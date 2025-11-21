@@ -1,0 +1,1124 @@
+*{
+    margin: 0px;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    
+}
+
+body{
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+header{
+    width: auto;
+    height: 103vh;
+    background:url("images/backg.jpg");
+    background-size: contain;
+    background-attachment: fixed;
+    background-position: center;
+    justify-content: center;
+    background-size: center;
+       
+}
+
+nav{
+    width: 101%;
+    height: 90px;
+    background: White;
+    color: black;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 0px 0px;
+    position: fixed;
+    top:0;
+    z-index: 1;
+    left: 0px;
+    
+}
+
+
+.logo{
+    font-family: sans-serif;
+    font-size: 2em;
+}
+
+.logo span{
+    color: #e74c3c;
+}
+
+.menu a{
+    text-decoration: none;
+    color: black;
+    padding: 10px 20px;
+    font-family: sans-serif;
+    font-size: 20px;
+    
+}
+
+.menu a:first-child{
+    color: #e74c3c;
+}
+
+.menu a:hover{
+    color:#e74c3c ;
+}
+
+.icon i{
+    font-size: 20px;
+    left: 20%;
+}
+.icon i:hover{
+    color: #e74c3c;
+}
+.icon a{
+    text-decoration: none;
+    background: #e74c3c;
+    color: white;
+    padding: 10px 20px;
+    margin-left: 30px;
+    border-radius: 5px;
+}
+
+.h-text{
+    color: white;
+    max-width: 700px;
+    position: absolute;
+    top: 10px ;
+    left: 30px ;
+    right: 50%;
+    transform: translate(50%,50%);
+    padding: 5% 0%;
+    text-align: center;
+}
+#Hotel {
+    font-size: 50px;
+    margin-bottom: 4px;
+}
+.h-text h1{
+    font-family: sans-serif;
+    font-size: 1.5em;
+    line-height: 1em;
+}
+.h-text input{
+    width: 60%;
+    padding: 20px;
+    border: none;
+    outline: none;
+    font-size: 20px;
+    border-radius: 8px;
+    margin-top: 5px;
+}
+.h-text button{
+    width: 30%;
+    padding: 20px;
+    background: #e74c3c;
+    color: white;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+    font-size: 20px;
+    margin-top: 5px;
+}
+
+
+.welcome {
+    padding-top: 20PX;
+    width: 100%;
+    
+}
+
+.welcome .container{
+    justify-content: center;
+    padding: 50px 10px; 
+    text-align: center;
+    padding-left: 15px;
+    padding-right: 15px;
+    background-color: #e7e6e6;
+}
+
+.welcome h2{
+    font-family: sans-serif;
+    font-size: 50px;   
+}
+.welcome span{
+    color: #e74c3c;
+}
+.welcome p{
+    font-family: sans-serif;
+    font-size:20px ;
+    top: 20%;
+    padding: 5%;
+    justify-content: center;
+}
+.welcome button{
+    background-color: #e74c3c;
+    text-align: center;
+    color: white;
+    font-family: sans-serif;
+    size: 20px;
+    border-radius: 10px;
+    width: 150px;
+    height: 50px;
+}
+
+
+
+
+.filter-hotel{
+    padding: 100px;
+    background-color: #dfc2c2;
+    
+
+}
+
+.portfolio-menu{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.portfolio-menu ul li {
+    list-style: none;
+    display: inline-block;
+    margin: 20px 0px;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: sans-serif;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: 0.5s ease;
+    text-align: center;
+}
+
+
+.portfolio-menu ul  a{
+    text-decoration: none;
+    background: #e74c3c;
+    color: white;
+    padding: 10px 20px;
+    margin-left: 30px;
+    border-radius: 5px;
+    
+}
+
+    
+
+.portfolio-menu ul li:hover{
+    color: white;
+    background: #e74c3c;
+    border-radius: 8px;
+}
+
+li.active{
+    color: white;
+    background: #e74c3c;
+    border-radius: 8px;  
+}
+
+
+.portfolio-menu ul li div {
+    list-style: none;
+    display: inline-block;
+    margin: 20px 0px;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: sans-serif;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: 0.5s ease;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+.portfolio-item{
+    width: 100%;  
+}
+.portfolio-item .item{
+    float: left;
+    margin-bottom: 20px;
+    margin-right: 20px;
+    width: calc(25% - 15px);   /* up to 4 per row on desktop */
+    aspect-ratio: 4 / 3;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+    transition: all .2s ease;
+}
+.portfolio-item .item:hover{
+    box-shadow: 0 6px 14px rgba(0,0,0,.12);
+    transform: translateY(-1px);
+}
+.portfolio-item .item img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+@media (max-width: 1024px) {
+    .portfolio-item .item{ width: calc(33.333% - 14px); }
+}
+@media (max-width: 768px) {
+    .portfolio-item .item{ width: calc(50% - 10px); margin-right: 10px; }
+}
+@media (max-width: 480px) {
+    .portfolio-item .item{ width: 100%; margin-right: 0; }
+}
+
+
+.grid{
+    display:  grid;
+    grid-template-columns: repeat(5,1fr);
+    grid-gap: 20px;
+}
+input{
+    outline: none;
+    border: none;
+    width: 100%;
+    font-size: 16px;
+
+}
+.book{
+    padding: 45px 65px;
+    background: #282834;
+    color: #fff;
+}
+.book h1{
+    font-family: serif;
+    font-size: 45px;
+
+}
+.book h1 span{
+    color: #e74c3c;
+}
+.book input{
+    padding: 20px;
+}
+.book input:nth-last-child(1){
+    background: #e74c3c;
+    color: #fff;
+}
+
+
+
+
+
+
+
+
+
+section .feat {
+    margin: 60px auto;
+    width: 100%;
+    max-width: 1200px;
+    background: none;
+    padding: 24px;
+}
+
+
+.img2 {
+    height: 509px;
+    width: 415px;
+    padding-left: 24px;
+    padding-right: 0px;
+    padding-top: 3px;
+    margin-left: -40%;
+    
+    
+}
+section.feat div{
+    margin-right: 0;
+}
+/* New facility layout */
+.feature .feature-wrap{ display: grid; grid-template-columns: 1fr; gap: 24px; align-items: start; }
+.feature .feature-left{ }
+.feature .feature-right img{ width: 100%; height: 100%; border-radius: 12px; object-fit: cover; display: block; }
+.feature { padding: 48px 16px; background: #f7f7f8; }
+.feature .content h1 { margin-bottom: 8px; }
+.feature .content .subtext { color: #555; margin-bottom: 12px; font-size: 16px; }
+.feature .facility-grid{ display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 12px; margin-top: 16px; }
+.feature .facility-grid li{ display: flex; align-items: center; gap: 10px; padding: 12px 14px; background: #ffffff; border: 1px solid #eee; border-radius: 8px; box-shadow: 0 1px 2px rgba(0,0,0,0.04); }
+.feature .facility-grid li:hover{ box-shadow: 0 4px 10px rgba(0,0,0,0.08); }
+.feature .facility-grid li i{ color: #e74c3c; min-width: 18px; text-align: center; }
+@media (max-width: 991px){ .feature .facility-grid{ grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (max-width: 600px){ .feature .facility-grid{ grid-template-columns: 1fr; } }
+
+@media (max-width: 991px){
+  .feature .feature-wrap{ grid-template-columns: 1fr; }
+  section div.content h1{ font-size: 36px; }
+}
+
+
+section div.content {
+    padding-left: 30px;
+
+}
+
+section div.content h1{
+    font-family: serif;
+    font-size: 48px;
+}
+section div.content li{
+    padding: 12px;
+    font-family: serif;
+    font-size: 18px;
+    color: #222;
+    background: #fff;
+    border-radius: 10px;
+}
+
+
+
+
+
+
+section.explrujjain{
+    margin-top: 15px;
+    padding: 40px 46px;
+    background-color: rgb(99, 99, 104);
+    top: 10px;
+}
+section.explrujjain h1{
+    padding-left: 500px;
+    padding-top: 21px;
+    font-size: 50px;
+}
+section div.explore h1{
+    padding-left: 560px;
+    padding-top: 20px;
+    font-size: 33px;
+    font-family: bold;
+}
+section div.mahakal{
+    font-size: 15px;
+    font-family: sans-serif;
+    padding-top: 34px;
+}
+section div.mahakal img{
+    padding-top: 0px;
+}
+section div.mahakal h2{
+    background-image: url(mahakal.jpeg);
+    background-repeat: no-repeat;
+    background-size: 401px 224px;
+    padding-left: 500px;
+    padding-right: 81px;
+    text-align: justify;
+}
+    
+
+
+
+
+section div.harsidhi{
+    font-size: 15px;
+    font-family: sans-serif;
+    padding-top: 34px;
+}
+section div.harsidhi img{
+    padding-top: 0px;
+}
+section div.harsidhi h2{
+    background-image: url(harsidhi.jpeg);
+    background-repeat: no-repeat;
+    background-size: 401px 193px;
+    padding-left: 500px;
+    padding-right: 81px;
+    text-align: justify;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+section div.explore button{
+    margin-top: 15px;
+    margin-left: 50%;
+    padding: 10px 20px;
+    font-size: 20px;
+    background-color: #e74c3c;
+    text-align: center;
+    color: white;
+    font-family: sans-serif;
+    size: 20px;
+    border-radius: 10px;
+    width: 150px;
+    height: 50px;
+    font-display: 10px;
+
+}
+
+
+
+
+
+
+
+
+
+
+footer{
+    background:var(--footer);
+    padding:4rem 0;
+    padding-left: 13px;
+}
+footer .container{
+    display:flex;
+    color:var(--pure);
+}
+
+footer .box{
+    flex:1;
+    margin-right:2rem;
+    text-align:center;
+}
+
+footer .instagram-api img{
+    width:100%;
+    height:100%;
+    object-fit: cover;
+}
+
+footer .instagram-api .design{
+    width:100%;
+    height:7%;
+    object-fit: cover; 
+}
+footer .instagram-api .post-wrap{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+}
+footer .instagram-api .post-wrap > div{
+    width: calc(1/3*100% - (1 - 1/3)*10px);
+    margin-bottom:10px;
+}
+footer .box ul{
+    list-style-type: none;
+}
+footer .box ul li a{
+    color:var(--pure);
+    text-decoration: none;
+    transition: all .3s ease;
+    -webkit-transition: all .3s ease;
+    -moz-transition: all .3s ease;
+    -ms-transition: all .3s ease;
+    -o-transition: all .3s ease;
+}
+footer .box ul li a:hover{
+    color:var(--primary);
+}
+footer .box h3{
+    border-bottom:1px solid var(--primary);
+    padding-bottom:1rem;
+    margin-bottom:1rem;
+}
+
+footer .box p{
+    line-height: 1.6;
+    margin-bottom:1rem;
+}
+footer .box ul li{
+    margin-bottom:1rem;
+}
+footer .box:nth-child(3) > div {
+    display:flex;
+    justify-content: center;
+}
+footer .box:nth-child(3){
+    text-align: left;
+}
+footer .box:nth-child(3) h3{
+    text-align: center;
+}
+footer .box:nth-child(3) > div img{
+    margin-right:1rem;
+}
+footer .box:nth-child(3) ul li{
+    margin-bottom:1.5rem;
+}
+
+footer.copyright{
+    padding:1rem 0;
+    background: var(--secondary);
+    color:var(--pure);
+    text-align: center;
+    font-size: 0.75rem;
+}
+footer.copyright a{
+    color:var(--primary);
+    text-decoration: none;
+}
+
+/* Mobile hamburger menu button (hidden on desktop) */
+.nav-toggle { display: none; background: transparent; border: none; font-size: 24px; color: #000; cursor: pointer; }
+
+/* Reveal menu when nav is toggled open on small screens */
+@media (max-width: 768px) {
+  .nav-toggle { display: block; }
+  nav.open .menu { display: block !important; width: 100%; text-align: center; }
+  nav.open .menu a { display: inline-block; margin: 6px 8px 0 0; }
+  nav.open .icon { display: block; width: 100%; text-align: center; margin-top: 8px; }
+}
+
+/* Facility section layout: description on left, image on right (fills blank side) */
+section .feat {
+  position: relative;
+  margin: 60px auto;
+  width: 100%;
+  max-width: 1200px;
+  height: auto;
+  background: none; /* remove background image from container */
+  padding: 24px;
+}
+/* Show the feature image on the right half using a pseudo-element */
+section .feat::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 50%;
+  background: url(featbg.jpeg) no-repeat center / cover;
+  border-radius: 8px;
+}
+/* Ensure content stays on the left; give it space so it doesn't overlap the image */
+section .feat .content {
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+  padding-right: 52%;
+}
+/* Improve readability on light backgrounds */
+section div.content h1 { color: #111; }
+section div.content li { color: #333; }
+
+/* Responsive: stack on small screens */
+@media (max-width: 768px) {
+  section .feat { padding: 16px; }
+  section .feat::after { position: static; display: block; width: 100%; height: 240px; border-radius: 8px; margin-top: 12px; }
+  section .feat .content { padding-right: 0; max-width: 100%; }
+  section div.content h1 { font-size: 40px; }
+  section div.content li { font-size: 18px; }
+}
+
+
+/* ------------------------------ */
+/* Responsive & usability overrides */
+/* ------------------------------ */
+
+/* Fluid media */
+img, video {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Header background should cover viewport */
+header {
+    background-size: cover;
+}
+
+/* Fix nav width and allow wrapping on small screens */
+nav {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* Hero section: improve mobile layout */
+.h-text {
+    right: auto;
+}
+@media (max-width: 768px) {
+    header {
+        height: auto;
+        background-attachment: scroll; /* avoid jank on mobile */
+    }
+    nav {
+        height: auto;
+        padding: 12px 16px;
+        justify-content: space-between;
+    }
+    .logo {
+        font-size: 1.4em;
+    }
+    .menu a {
+        font-size: 16px;
+        padding: 8px 12px;
+    }
+    .icon a {
+        margin-left: 12px;
+        padding: 8px 12px;
+    }
+    .h-text {
+        position: static;
+        transform: none;
+        max-width: 100%;
+        padding: 100px 16px 24px; /* space for fixed nav */
+        text-align: center;
+    }
+    #Hotel {
+        font-size: 36px;
+    }
+    .h-text h1 {
+        font-size: 1.25em;
+        line-height: 1.3;
+    }
+    .h-text input,
+    .h-text button {
+        width: 100%;
+        padding: 14px;
+        font-size: 16px;
+        margin-top: 8px;
+    }
+}
+
+/* Welcome section text sizing */
+@media (max-width: 768px) {
+    .welcome h2 { font-size: 32px; }
+    .welcome p { font-size: 16px; padding: 16px; }
+}
+
+/* Filter/portfolio grid: responsive columns while keeping floats for Isotope */
+.portfolio-item .item {
+    width: calc(25% - 15px);
+    height: auto;
+}
+.portfolio-item .item img {
+    height: auto;
+}
+@media (max-width: 1024px) {
+    .portfolio-item .item { width: calc(33.333% - 14px); }
+}
+@media (max-width: 768px) {
+    .filter-hotel { padding: 40px 16px; }
+    .portfolio-menu ul li { font-size: 16px; padding: 8px 12px; }
+    .portfolio-item .item { width: calc(50% - 10px); margin-right: 10px; }
+}
+@media (max-width: 480px) {
+    .portfolio-item .item { width: 100%; margin-right: 0; }
+}
+
+/* Booking form grid responsiveness */
+@media (max-width: 1024px) {
+    .grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 768px) {
+    .book { padding: 32px 16px; }
+    .book h1 { font-size: 32px; }
+    .grid { grid-template-columns: repeat(2, 1fr); grid-gap: 12px; }
+}
+@media (max-width: 480px) {
+    .grid { grid-template-columns: 1fr; }
+}
+
+/* Facility feature block: prevent overflow on small screens */
+@media (max-width: 992px) {
+    section .feat {
+        margin-left: 0;
+        width: 100%;
+        background-position: center;
+    }
+}
+@media (max-width: 768px) {
+    section div.content h1 { font-size: 40px; }
+    section div.content li { font-size: 18px; }
+}
+
+/* Explore Ujjain section: remove background-images in h2 on small screens and stack text */
+@media (max-width: 1024px) {
+    section.explrujjain { padding: 24px 16px; }
+    section.explrujjain h1 { padding-left: 0; text-align: center; font-size: 36px; }
+    section div.explore h1 { padding-left: 0; text-align: center; font-size: 28px; }
+}
+@media (max-width: 768px) {
+    section div.mahakal h2,
+    section div.harsidhi h2 {
+        background-image: none;
+        padding-left: 0;
+        padding-right: 0;
+    }
+    section div.explore button {
+        margin-left: 0;
+        display: block;
+        margin-inline: auto;
+    }
+}
+
+/* Footer: stack boxes on small screens */
+@media (max-width: 992px) {
+    footer .container { flex-wrap: wrap; }
+    footer .box { flex: 1 1 45%; margin-right: 0; margin-bottom: 24px; }
+}
+@media (max-width: 600px) {
+    footer .box { flex: 1 1 100%; }
+    footer { padding: 2rem 1rem; }
+}
+
+/* Small tweaks */
+.icon i { vertical-align: middle; }
+.menu a { white-space: nowrap; }
+
+/* Reduce excessive paddings on small screens */
+@media (max-width: 768px) {
+    .welcome { padding-top: 0; }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Media Queries for Responsiveness */
+
+@media (max-width: 991px) {
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 15px 0;
+    }
+
+    .menu a {
+        padding: 8px 15px;
+        font-size: 18px;
+    }
+
+    .icon a {
+        margin-left: 15px;
+    }
+
+    .h-text {
+        top: 20%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        padding: 0 20px;
+    }
+
+    .h-text h1 {
+        font-size: 1.2em;
+    }
+
+    .h-text input, .h-text button {
+        width: 90%;
+        margin-top: 10px;
+    }
+
+    .welcome .container {
+        padding: 30px 10px;
+    }
+
+    .welcome h2 {
+        font-size: 40px;
+    }
+
+    .welcome p {
+        padding: 2%;
+    }
+
+    .filter-hotel {
+        padding: 50px 10px;
+    }
+
+    .portfolio-menu ul li {
+        margin: 10px 5px;
+        font-size: 16px;
+        padding: 8px 15px;
+    }
+
+    .portfolio-item .item {
+        width: 48%;
+        margin-right: 2%;
+    }
+
+    .book .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    section .feat {
+        margin-left: 10%;
+        width: 80%;
+        height: auto;
+    }
+
+    section div.content h1 {
+        font-size: 50px;
+    }
+
+    section div.content li {
+        font-size: 20px;
+    }
+
+    section.explrujjain h1 {
+        padding-left: 10%;
+        font-size: 40px;
+    }
+
+    section div.explore h1 {
+        padding-left: 10%;
+        font-size: 28px;
+    }
+
+    section div.mahakal h2, section div.harsidhi h2 {
+        background-size: 100% auto;
+        padding-left: 10px;
+        padding-right: 10px;
+        text-align: left;
+    }
+
+    section div.explore button {
+        margin-left: 10%;
+    }
+
+    footer .container {
+        flex-direction: column;
+    }
+
+    footer .box {
+        margin-right: 0;
+        margin-bottom: 2rem;
+    }
+
+    footer .box:nth-child(3) {
+        text-align: center;
+    }
+
+    footer .box:nth-child(3) > div {
+        justify-content: center;
+    }
+
+    footer .instagram-api .post-wrap > div {
+        width: calc(1/2*100% - (1 - 1/2)*10px);
+    }
+}
+
+@media (max-width: 768px) {
+    .menu {
+        display: none;
+    }
+
+    .icon {
+        width: 100%;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    .h-text {
+        top: 30%;
+    }
+
+    .h-text h1 {
+        font-size: 1em;
+    }
+
+    .portfolio-item .item {
+        width: 90%;
+        float: none;
+        margin: 0 auto 20px auto;
+    }
+
+    .book .grid {
+        grid-template-columns: 1fr;
+    }
+
+    section .feat {
+        margin-left: 5%;
+        width: 90%;
+    }
+
+    section div.content h1 {
+        font-size: 40px;
+    }
+
+    section div.content li {
+        font-size: 18px;
+    }
+
+    section.explrujjain h1 {
+        padding-left: 5%;
+        font-size: 30px;
+    }
+
+    section div.explore h1 {
+        padding-left: 5%;
+        font-size: 24px;
+    }
+
+    section div.mahakal h2, section div.harsidhi h2 {
+        background-size: 100% auto;
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    section div.explore button {
+        margin-left: 5%;
+    }
+
+    footer .box {
+        margin-right: 0;
+    }
+
+    footer .instagram-api .post-wrap > div {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo {
+        font-size: 1.5em;
+    }
+
+    .icon i {
+        font-size: 18px;
+    }
+
+    .icon a {
+        padding: 8px 15px;
+        margin-left: 10px;
+    }
+
+    .h-text h1 {
+        font-size: 0.8em;
+    }
+
+    .h-text input, .h-text button {
+        width: 100%;
+    }
+
+    .welcome h2 {
+        font-size: 30px;
+    }
+
+    .welcome p {
+        font-size: 16px;
+    }
+
+    .welcome button {
+        width: 120px;
+        height: 40px;
+    }
+
+    .portfolio-menu ul li {
+        font-size: 14px;
+        padding: 5px 10px;
+    }
+
+    .portfolio-item .item {
+        width: 100%;
+    }
+
+    .book {
+        padding: 30px 20px;
+    }
+
+    .book h1 {
+        font-size: 35px;
+    }
+
+    section .feat {
+        margin-left: 2%;
+        width: 96%;
+    }
+
+    section div.content h1 {
+        font-size: 30px;
+    }
+
+    section div.content li {
+        font-size: 16px;
+    }
+
+    section.explrujjain h1 {
+        padding-left: 2%;
+        font-size: 25px;
+    }
+
+    section div.explore h1 {
+        padding-left: 2%;
+        font-size: 20px;
+    }
+
+    section div.mahakal h2, section div.harsidhi h2 {
+        font-size: 14px;
+        background-size: 100% auto;
+        padding-left: 2%;
+        padding-right: 2%;
+    }
+
+    section div.explore button {
+        margin-left: 2%;
+    }
+
+    footer .box h3 {
+        font-size: 20px;
+    }
+
+    footer .box p {
+        font-size: 14px;
+    }
+}
+
+
+
+
+/* Contact section */
+.contact { padding: 48px 16px; background: #f9f9fb; }
+.contact .container { max-width: 1100px; margin: 0 auto; }
+.contact h2 { margin-bottom: 8px; }
+.contact .contact-grid iframe { width: 100%; height: 320px; border: 0; border-radius: 8px; }
+
+/* Floating call / WhatsApp */
+.floating-cta { position: fixed; right: 16px; bottom: 16px; display: flex; flex-direction: column; gap: 10px; z-index: 999; }
+.floating-cta .fab { width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; color: #fff; text-decoration: none; box-shadow: 0 6px 18px rgba(0,0,0,0.2); }
+.floating-cta .fab.call { background: #e74c3c; }
+.floating-cta .fab.wa { background: #25D366; }
+.floating-cta .fab i { font-size: 22px; }
+@media (max-width: 480px){ .floating-cta .fab { width: 48px; height: 48px; } }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

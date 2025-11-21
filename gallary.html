@@ -1,0 +1,108 @@
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="gallary.css">
+</head>
+<body>
+    <header>
+        <nav>
+
+            <div class="logo">
+                Hotel <span>Shree</span> Mayur Vahini
+            </div>
+            <button class="nav-toggle" aria-label="Toggle navigation"><i class="fa fa-bars"></i></button>
+
+            <div class="menu">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Gallary</a>
+                <a href="#">Contact</a>
+            </div>
+
+            <div class="icon">
+                <i class="fa fa-search"></i>
+                <a href="login.html">login</a>
+                
+            </div>
+        </nav>
+        <!--
+        <div class="portfolio-item">
+            <div class=" item double-bed">
+                <img src="images/HOT6.jpg" alt="images" width="100" height="100">  
+                <a href="images/HOT6.jpg" class="icon icon-FullScreen img-popup"></a>  
+            </div>
+            <div class=" item double-bed">
+                <img src="images/HOT7.jpg" alt="images" width="100" height="100">    
+            </div>
+            <div class=" item double-bed">
+                <img src="images/HOT8.jpg" alt="images" width="100" height="100">    
+            </div>
+            <div class=" item double-bed">
+                <img src="images/HOT11.jpg" alt="images" width="100" height="100">    
+            </div>
+            <div class=" item four-bed">
+                <img src="images/HOT1.jpg" alt="images" width="100" height="100">    
+            </div>
+            <div class=" item four-bed">
+                <img src="images/HOT2.jpg" alt="images" width="100" height="100">    
+            </div>
+            <div class=" item four-bed">
+                <img src="images/HOT3.jpg" alt="images" width="100" height="100">    
+            </div>
+            <div class=" item four-bed">
+                <img src="images/HOT4.jpg" alt="images" width="100" height="100">
+            </div>
+            <div class=" item four-bed">
+                <img src="images/HOT5.jpg" alt="images" width="100" height="100">
+            </div>
+            <div class=" item four-bed">
+                <img src="images/HOT9.jpg" alt="images" width="100" height="100">
+            </div>
+            <div class=" item four-bed">
+                <img src="images/HOT10.jpg" alt="images" width="100" height="100">
+            </div>
+            <a href=images class="icon icon-FullScreen img-popup"></a>
+        </div>
+    -->
+
+
+
+
+    <div class="gallery">
+       <a href="images/HOT1.jpg"> <img src="images/HOT1.jpg" alt=""></a>
+       <a href="images/HOT2.jpg"> <img src="images/HOT2.jpg" alt=""></a>
+       <a href="images/HOT3.jpg"> <img src="images/HOT3.jpg" alt=""></a>
+       <a href="images/HOT4.jpg"> <img src="images/HOT4.jpg" alt=""></a>
+       <a href="images/HOT5.jpg"> <img src="images/HOT5.jpg" alt=""></a>
+       <a href="images/HOT6.jpg"> <img src="images/HOT6.jpg" alt=""></a>
+       <a href="images/HOT7.jpg"> <img src="images/HOT7.jpg" alt=""></a>
+       <a href="images/HOT8.jpg"> <img src="images/HOT8.jpg" alt=""></a>
+       <a href="images/HOT9.jpg"> <img src="images/HOT9.jpg" alt=""></a>
+       <a href="images/HOT10.jpg"> <img src="images/HOT10.jpg" alt=""></a>
+       <a href="images/HOT11.jpg"> <img src="images/HOT11.jpg" alt=""></a>
+    </div>
+    </header>
+    
+    <script>
+      (function(){
+        const nav = document.querySelector('header nav');
+        const btn = document.querySelector('.nav-toggle');
+        if (btn && nav) {
+          btn.addEventListener('click', function(){
+            nav.classList.toggle('open');
+          });
+          nav.querySelectorAll('.menu a').forEach(a => a.addEventListener('click', ()=> nav.classList.remove('open')));
+        }
+        // Lazy-load images if not set
+        document.querySelectorAll('img:not([loading])').forEach(img => { img.loading = 'lazy'; });
+      })();
+    </script>
+</body>
+</html>
+
+
